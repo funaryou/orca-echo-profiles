@@ -118,6 +118,7 @@ def main():
                 raise ValueError(f"{name} Layer {layer}: expected knob indexes 0, 1, 2")
             diagrams[f"{name}-layer-{layer}.svg"] = render(os_name, layer, raw_keys, tap_holds, knobs)
 
+    OUTPUT.mkdir(parents=True, exist_ok=True)
     for filename, svg in diagrams.items():
         (OUTPUT / filename).write_text(svg, encoding="utf-8")
 

@@ -1,43 +1,27 @@
 name: Release profile
 on:
   push:
-    tags: ['mac-v*', 'win-v*']
+    branches: [main]
+    paths: ['profiles/mac/**', 'profiles/win/**', '.github/workflows/release.yml', 'scripts/release-profiles.sh']
   workflow_dispatch:
-    inputs:
-      tag:
-        description: Existing profile tag
-        required: true
-        type: string
 
 permissions:
   contents: write
 
+concurrency: release-profiles
+
 jobs:
   release:
     runs-on: ubuntu-latest
-    env:
-      GH_TOKEN: ${{ github.token }}
-      GH_REPO: ${{ github.repository }}
-      TAG: ${{ inputs.tag || github.ref_name }}
     steps:
-      - name: Publish the JSON from the tagged commit
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Tag and publish profile commits in order
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          [[ $TAG =~ ^(mac|win)-v[0-9]+\.[0-9]+\.[0-9]+$ ]] || exit 1
-          case "$TAG" in
-            mac-*) file=mac-profile.json; os=mac; title=macOS ;;
-            win-*) file=windows-profile.json; os=win; title=Windows ;;
-          esac
-          gh api -H 'Accept: application/vnd.github.raw+json' \
-            "repos/$GH_REPO/contents/profiles/$os/$file?ref=$TAG" > "$file"
-          jq -e '.keymap | length == 8' "$file" >/dev/null
-          if gh release view "$TAG" >/dev/null 2>&1; then
-            if gh release view "$TAG" --json assets --jq '.assets[].name' | grep -Fxq "$file"; then
-              gh release download "$TAG" --pattern "$file" --dir published
-              cmp "$file" "published/$file"
-            else
-              gh release upload "$TAG" "$file"
-            fi
-          else
-            gh release create "$TAG" "$file" --verify-tag --title "Orca echo JP · $title ${TAG#*-}" \
-              --notes "Keychron Launcher 用の $title プロファイルです。Assets から $file をダウンロードしてください。"
-          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          bash scripts/release-profiles.sh

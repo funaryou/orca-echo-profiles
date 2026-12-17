@@ -1,6 +1,5 @@
 """Git hooks for separate Orca echo profile releases."""
 
-import re
 import subprocess
 import sys
 from pathlib import Path
@@ -17,20 +16,8 @@ def scope(path):
     return "common"
 
 
-def next_tag(system):
-    prefix = f"{system}-v"
-    tags = git("tag", "--list", prefix + "*").splitlines()
-    versions = [tuple(map(int, tag[len(prefix):].split("."))) for tag in tags
-                if re.fullmatch(prefix + r"\d+\.\d+\.\d+", tag)]
-    if not versions:
-        return prefix + "1.0.0"
-    major, minor, patch = max(versions)
-    return f"{prefix}{major}.{minor}.{patch + 1}"
-
-
 def main(hook, *args):
-    revision = ("--cached",) if hook != "post-commit" else ("HEAD^", "HEAD")
-    paths = git("diff", "--name-only", "--no-renames", "-z", *revision).split("\0")
+    paths = git("diff", "--name-only", "--no-renames", "-z", "--cached").split("\0")
     scopes = {scope(path) for path in paths if path}
     if len(scopes) > 1:
         sys.exit("macOS・Windows・共通の変更は別々にステージしてコミットしてください。")
@@ -44,11 +31,6 @@ def main(hook, *args):
                 sys.exit("共通の変更には OS の接頭辞を付けないでください。")
         elif not message.startswith(system + ":"):
             sys.exit(f"コミットメッセージを {system}: で始めてください。")
-    elif system != "common" and hook == "post-commit":
-        tag = next_tag(system)
-        if subprocess.call(["git", "tag", "-a", tag, "-m", tag, "HEAD"]):
-            sys.exit(f"コミットは完了しましたが {tag} の作成に失敗しました。タグを確認してください。")
-        print(f"タグを作成しました: {tag}")
 
 
 if __name__ == "__main__":
