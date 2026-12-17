@@ -93,8 +93,8 @@ Keychron Orca echo JPのmacOS用・Windows用プロファイルです。この�
 ## プロファイルを使う・更新する
 
 1. 対象OSのJSONをダウンロードし、[Keychron Launcher](https://launcher.keychron.com/#/keymap)の「キーマップ → インポート」で読み込みます。
-2. 設定を更新したら、Launcherからエクスポートし直し、対応する `temp/*-profile.json` を差し替えます。
-3. リポジトリのルートで次のコマンドを実行し、JSONと生成された配置図をコミットします。
+2. 設定を更新したら、Launcherからエクスポートし直し、対応するOSのエクスポートJSONを差し替えます。
+3. リポジトリのルートで次のコマンドを実行し、JSONと生成された配置図をOS別にコミットします。バージョンタグの付け方は[コミットルール](AGENTS.md)を参照してください。
 
 ```bash
 python3 scripts/render-keymaps.py
