@@ -92,12 +92,32 @@ Keychron Orca echo JPのmacOS用・Windows用プロファイルです。この�
 
 ## プロファイルを使う・更新する
 
-1. 対象OSのJSONをダウンロードし、[Keychron Launcher](https://launcher.keychron.com/#/keymap)の「キーマップ → インポート」で読み込みます。
-2. 設定を更新したら、Launcherからエクスポートし直し、対応するOSのエクスポートJSONを差し替えます。
-3. リポジトリのルートで次のコマンドを実行し、JSONと生成された配置図をOS別にコミットします。バージョンタグの付け方は[コミットルール](AGENTS.md)を参照してください。
+対象OSのJSONをダウンロードし、[Keychron Launcher](https://launcher.keychron.com/#/keymap)の「キーマップ → インポート」で読み込みます。
+
+### 初回設定
+
+クローン後にリポジトリのルートで次の設定を行います。Gitフック（コミット時に自動で動く処理）にはPython 3を使います。
 
 ```bash
-python3 scripts/render-keymaps.py
+git config --local core.hooksPath .githooks
+git config --local push.followTags true
 ```
+
+### 更新手順
+
+1. `git fetch --tags` で最新のタグを取得し、LauncherからエクスポートしたJSONを対象OSのフォルダで差し替えます。
+2. 対象OSのファイルだけをステージ（次のコミットに含める変更を選択）します。macOSとWindows、共通ファイルは別々にコミットします。
+3. macOSは `mac:`、Windowsは `win:` で始まるメッセージでコミットします。JSONの変更があると、コミット直前に `scripts/render-keymaps.py` が対象OSの配置図を再生成してコミットに含めます。
+4. コミット成功後に対象OSのタグの末尾が1つ進みます。`git push` でコミットと注釈付きタグを公開します。
+
+macOSを更新する例です。
+
+```bash
+git add profiles/mac
+git commit -m "mac: 親指キーの割り当てを更新"
+git push
+```
+
+両OSの図を手元で確認するときは `python3 scripts/render-keymaps.py` で再生成できます。詳細は[コミットルール](AGENTS.md)を参照してください。
 
 配置図はJSONのキー割り当て、短押し・長押し、ホイール回転を表示します。マクロ名は記録されているスロット番号で表示します。物理配置と表示名は接続時のKeychron Launcherを参照しています。
