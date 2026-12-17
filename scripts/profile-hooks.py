@@ -44,16 +44,11 @@ def main(hook, *args):
                 sys.exit("共通の変更には OS の接頭辞を付けないでください。")
         elif not message.startswith(system + ":"):
             sys.exit(f"コミットメッセージを {system}: で始めてください。")
-    elif system != "common":
-        if hook == "pre-commit":
-            image = "windows" if system == "win" else "mac"
-            if f"profiles/{system}/{image}-profile.json" in paths:
-                subprocess.run([sys.executable, "scripts/render-keymaps.py", "--staged", image], check=True)
-        elif hook == "post-commit":
-            tag = next_tag(system)
-            if subprocess.call(["git", "tag", "-a", tag, "-m", tag, "HEAD"]):
-                sys.exit(f"コミットは完了しましたが {tag} の作成に失敗しました。タグを確認してください。")
-            print(f"タグを作成しました: {tag}")
+    elif system != "common" and hook == "post-commit":
+        tag = next_tag(system)
+        if subprocess.call(["git", "tag", "-a", tag, "-m", tag, "HEAD"]):
+            sys.exit(f"コミットは完了しましたが {tag} の作成に失敗しました。タグを確認してください。")
+        print(f"タグを作成しました: {tag}")
 
 
 if __name__ == "__main__":

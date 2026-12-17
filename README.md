@@ -92,7 +92,7 @@ Keychron Orca echo JPのmacOS用・Windows用プロファイルです。この�
 
 ## プロファイルを使う・更新する
 
-対象OSのJSONをダウンロードし、[Keychron Launcher](https://launcher.keychron.com/#/keymap)の「キーマップ → インポート」で読み込みます。
+[Releases](https://github.com/funaryou/orca-echo-profiles/releases) で対象OSのバージョンを選び、Assets からJSONをダウンロードし、[Keychron Launcher](https://launcher.keychron.com/#/keymap)の「キーマップ → インポート」で読み込みます。
 
 ### 初回設定
 
@@ -105,10 +105,10 @@ git config --local push.followTags true
 
 ### 更新手順
 
-1. `git fetch --tags` で最新のタグを取得し、LauncherからエクスポートしたJSONを対象OSのフォルダで差し替えます。
+1. `git pull --ff-only --tags` で最新の配置図とタグを取得し、LauncherからエクスポートしたJSONを対象OSのフォルダで差し替えます。
 2. 対象OSのファイルだけをステージ（次のコミットに含める変更を選択）します。macOSとWindows、共通ファイルは別々にコミットします。
-3. macOSは `mac:`、Windowsは `win:` で始まるメッセージでコミットします。JSONの変更があると、コミット直前に `scripts/render-keymaps.py` が対象OSの配置図を再生成してコミットに含めます。
-4. コミット成功後に対象OSのタグの末尾が1つ進みます。`git push` でコミットと注釈付きタグを公開します。
+3. macOSは `mac:`、Windowsは `win:` で始まるメッセージでコミットします。コミット成功後に対象OSのタグの末尾が1つ進みます。
+4. `git push` すると、GitHub Actions がタグごとに対応するJSONを Releases に公開します。`main` のJSONに変更があれば、配置図を再生成して差分をOS別に自動コミットします。
 
 macOSを更新する例です。
 

@@ -1,8 +1,6 @@
 """Render Orca echo JP diagrams from the original Keychron Launcher exports."""
 
-import argparse
 import json
-import subprocess
 from html import escape
 from pathlib import Path
 from string import ascii_uppercase
@@ -102,17 +100,9 @@ def render(os_name, layer, keys, tap_holds, knobs):
 
 
 def main():
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--staged", choices=PROFILES, help="Render and stage one profile from the Git index")
-    staged = parser.parse_args().staged
     diagrams = {}
     for name, (os_name, path) in PROFILES.items():
-        if staged and staged != name:
-            continue
-        if staged:
-            profile = json.loads(subprocess.check_output(["git", "show", ":" + path], cwd=ROOT))
-        else:
-            profile = json.loads((ROOT / path).read_text(encoding="utf-8"))
+        profile = json.loads((ROOT / path).read_text(encoding="utf-8"))
         if len(profile["keymap"]) != 8:
             raise ValueError(f"{name}: expected 8 layers")
         for layer, entries in enumerate(profile["keymap"]):
@@ -128,21 +118,8 @@ def main():
                 raise ValueError(f"{name} Layer {layer}: expected knob indexes 0, 1, 2")
             diagrams[f"{name}-layer-{layer}.svg"] = render(os_name, layer, raw_keys, tap_holds, knobs)
 
-    outputs = [OUTPUT / filename for filename in diagrams]
-    if staged and subprocess.call(["git", "diff", "--quiet", "--", *outputs], cwd=ROOT):
-        raise SystemExit("配置図に未ステージの変更があります。先に確認してください。")
-    if staged:
-        changed = subprocess.check_output(
-            ["git", "diff", "--cached", "--name-only", "--", *outputs], cwd=ROOT, text=True
-        )
-        for path in changed.splitlines():
-            output = ROOT / path
-            if not output.is_file() or output.read_text(encoding="utf-8") != diagrams[output.name]:
-                raise SystemExit(f"{path} のステージ済みの内容が生成結果と異なります。")
     for filename, svg in diagrams.items():
         (OUTPUT / filename).write_text(svg, encoding="utf-8")
-    if staged:
-        subprocess.run(["git", "add", "--", *outputs], cwd=ROOT, check=True)
 
 
 if __name__ == "__main__":
