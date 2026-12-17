@@ -16,38 +16,38 @@ Keychron Orca echo JPのmacOS用・Windows用プロファイルです。この�
 
 ### Layer 0
 
-![macOS Layer 0のキー配置](doc/materials/image/mac-layer-0.svg)
+![macOS Layer 0のキー配置](https://raw.githubusercontent.com/funaryou/orca-echo-profiles/keymaps/mac-layer-0.svg)
 
 <details>
 <summary>Layer 1〜7を表示</summary>
 
 ### Layer 1
 
-![macOS Layer 1のキー配置](doc/materials/image/mac-layer-1.svg)
+![macOS Layer 1のキー配置](https://raw.githubusercontent.com/funaryou/orca-echo-profiles/keymaps/mac-layer-1.svg)
 
 ### Layer 2
 
-![macOS Layer 2のキー配置](doc/materials/image/mac-layer-2.svg)
+![macOS Layer 2のキー配置](https://raw.githubusercontent.com/funaryou/orca-echo-profiles/keymaps/mac-layer-2.svg)
 
 ### Layer 3
 
-![macOS Layer 3のキー配置](doc/materials/image/mac-layer-3.svg)
+![macOS Layer 3のキー配置](https://raw.githubusercontent.com/funaryou/orca-echo-profiles/keymaps/mac-layer-3.svg)
 
 ### Layer 4
 
-![macOS Layer 4のキー配置](doc/materials/image/mac-layer-4.svg)
+![macOS Layer 4のキー配置](https://raw.githubusercontent.com/funaryou/orca-echo-profiles/keymaps/mac-layer-4.svg)
 
 ### Layer 5
 
-![macOS Layer 5のキー配置](doc/materials/image/mac-layer-5.svg)
+![macOS Layer 5のキー配置](https://raw.githubusercontent.com/funaryou/orca-echo-profiles/keymaps/mac-layer-5.svg)
 
 ### Layer 6
 
-![macOS Layer 6のキー配置](doc/materials/image/mac-layer-6.svg)
+![macOS Layer 6のキー配置](https://raw.githubusercontent.com/funaryou/orca-echo-profiles/keymaps/mac-layer-6.svg)
 
 ### Layer 7
 
-![macOS Layer 7のキー配置](doc/materials/image/mac-layer-7.svg)
+![macOS Layer 7のキー配置](https://raw.githubusercontent.com/funaryou/orca-echo-profiles/keymaps/mac-layer-7.svg)
 
 </details>
 
@@ -55,38 +55,38 @@ Keychron Orca echo JPのmacOS用・Windows用プロファイルです。この�
 
 ### Layer 0
 
-![Windows Layer 0のキー配置](doc/materials/image/windows-layer-0.svg)
+![Windows Layer 0のキー配置](https://raw.githubusercontent.com/funaryou/orca-echo-profiles/keymaps/windows-layer-0.svg)
 
 <details>
 <summary>Layer 1〜7を表示</summary>
 
 ### Layer 1
 
-![Windows Layer 1のキー配置](doc/materials/image/windows-layer-1.svg)
+![Windows Layer 1のキー配置](https://raw.githubusercontent.com/funaryou/orca-echo-profiles/keymaps/windows-layer-1.svg)
 
 ### Layer 2
 
-![Windows Layer 2のキー配置](doc/materials/image/windows-layer-2.svg)
+![Windows Layer 2のキー配置](https://raw.githubusercontent.com/funaryou/orca-echo-profiles/keymaps/windows-layer-2.svg)
 
 ### Layer 3
 
-![Windows Layer 3のキー配置](doc/materials/image/windows-layer-3.svg)
+![Windows Layer 3のキー配置](https://raw.githubusercontent.com/funaryou/orca-echo-profiles/keymaps/windows-layer-3.svg)
 
 ### Layer 4
 
-![Windows Layer 4のキー配置](doc/materials/image/windows-layer-4.svg)
+![Windows Layer 4のキー配置](https://raw.githubusercontent.com/funaryou/orca-echo-profiles/keymaps/windows-layer-4.svg)
 
 ### Layer 5
 
-![Windows Layer 5のキー配置](doc/materials/image/windows-layer-5.svg)
+![Windows Layer 5のキー配置](https://raw.githubusercontent.com/funaryou/orca-echo-profiles/keymaps/windows-layer-5.svg)
 
 ### Layer 6
 
-![Windows Layer 6のキー配置](doc/materials/image/windows-layer-6.svg)
+![Windows Layer 6のキー配置](https://raw.githubusercontent.com/funaryou/orca-echo-profiles/keymaps/windows-layer-6.svg)
 
 ### Layer 7
 
-![Windows Layer 7のキー配置](doc/materials/image/windows-layer-7.svg)
+![Windows Layer 7のキー配置](https://raw.githubusercontent.com/funaryou/orca-echo-profiles/keymaps/windows-layer-7.svg)
 
 </details>
 
@@ -100,24 +100,21 @@ Keychron Orca echo JPのmacOS用・Windows用プロファイルです。この�
 
 ```bash
 git config --local core.hooksPath .githooks
-git config --local push.followTags true
 ```
 
 ### 更新手順
 
-1. `git pull --ff-only --tags` で最新の配置図とタグを取得し、LauncherからエクスポートしたJSONを対象OSのフォルダで差し替えます。
-2. 対象OSのファイルだけをステージ（次のコミットに含める変更を選択）します。macOSとWindows、共通ファイルは別々にコミットします。
-3. macOSは `mac:`、Windowsは `win:` で始まるメッセージでコミットします。コミット成功後に対象OSのタグの末尾が1つ進みます。
-4. `git push` すると、GitHub Actions がタグごとに対応するJSONを Releases に公開します。`main` のJSONに変更があれば、配置図を再生成して差分をOS別に自動コミットします。
+1. LauncherからエクスポートしたJSONで、対象OSのファイルを差し替えます。
+2. macOSは `mac:`、Windowsは `win:` で始まるメッセージでOS別にコミットします。
+3. `main` にプッシュすると、GitHub Actions が各プロファイルのコミットにOS別のタグを付け、対応するJSONを [Releases](https://github.com/funaryou/orca-echo-profiles/releases) に公開します。JSONの更新時には配置図も自動生成します。
 
-macOSを更新する例です。
+macOSの例です。
 
 ```bash
-git add profiles/mac
-git commit -m "mac: 親指キーの割り当てを更新"
+git commit -m "mac: 親指キーの割り当てを更新" -- profiles/mac/mac-profile.json
 git push
 ```
 
-両OSの図を手元で確認するときは `python3 scripts/render-keymaps.py` で再生成できます。詳細は[コミットルール](AGENTS.md)を参照してください。
+各READMEは [keymaps ブランチ](https://github.com/funaryou/orca-echo-profiles/tree/keymaps) の最新の配置図を表示します。過去のバージョンのJSONは Releases から取得できます。[コミットルール](AGENTS.md)
 
 配置図はJSONのキー割り当て、短押し・長押し、ホイール回転を表示します。マクロ名は記録されているスロット番号で表示します。物理配置と表示名は接続時のKeychron Launcherを参照しています。
