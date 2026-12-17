@@ -5,7 +5,7 @@ Keychron Orca echo JPのmacOS用・Windows用プロファイルです。この�
 | プロファイル | 配置図 | インポート用JSON |
 | --- | --- | --- |
 | [macOS](profiles/mac/README.md) | [macOSの配置図](#macos) | [mac-profile.json](profiles/mac/mac-profile.json) |
-| Windows | [Windowsの配置図](#windows) | [windows-profile.json](temp/windows-profile.json) |
+| [Windows](profiles/win/README.md) | [Windowsの配置図](#windows) | [windows-profile.json](profiles/win/windows-profile.json) |
 
 - **黄色のキー**は上段が短押し、下段が長押しです。
 - **▽**は透過（下位の有効なレイヤーの割り当てを使う）、**—**は無効です。

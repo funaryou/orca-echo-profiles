@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "doc/materials/image"
 PROFILES = {
     "mac": ("macOS", "profiles/mac/mac-profile.json"),
-    "windows": ("Windows", "temp/windows-profile.json"),
+    "windows": ("Windows", "profiles/win/windows-profile.json"),
 }
 
 # Matrix columns run left to right across the two halves in Launcher.
