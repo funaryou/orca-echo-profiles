@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1112" height="424" viewBox="0 0 1112 424" role="img" aria-labelledby="title">
+<title id="title">Orca echo JP · macOS · Layer 0</title>
+<rect width="1112" height="424" rx="18" fill="#eff3f7"/>
+<g font-family="system-ui, sans-serif">
+<text x="28" y="37" fill="#18283a" font-size="24" font-weight="700">macOS · Layer 0</text>
+<text x="1084" y="36" text-anchor="end" fill="#526277" font-size="16">Orca echo JP</text>
+<path d="M34 57H514Q530 57 530 73V331Q530 347 514 344L367 323H34Q18 323 18 307V73Q18 57 34 57Z" fill="#dce5ee"/>
+<path d="M598 57H1078Q1094 57 1094 73V307Q1094 323 1078 323H745L598 344Q582 347 582 331V73Q582 57 598 57Z" fill="#dce5ee"/>
+<g transform="rotate(15 488 304)" fill="#7d90a4"><rect x="473" y="276" width="30" height="56" rx="9"/><path d="M481 283v42m7-42v42m7-42v42" stroke="#c7d3de" stroke-width="2"/></g>
+<circle cx="625" cy="310" r="24" fill="#7d90a4"/><circle cx="619" cy="303" r="10" fill="#a4b5c5"/>
+<g><rect x="30" y="99" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="62" y="125" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">Tab</text>
+</g>
+<g><rect x="100" y="99" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="132" y="125" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">Q</text>
+</g>
+<g><rect x="170" y="82" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="202" y="108" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">W</text>
+</g>
+<g><rect x="240" y="65" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="272" y="91" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">E</text>
+</g>
+<g><rect x="310" y="82" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="342" y="108" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">R</text>
+</g>
+<g><rect x="380" y="89" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="412" y="115" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">T</text>
+</g>
+<g><rect x="450" y="91" width="64" height="108" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="482" y="145" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">Mouse 1</text>
+</g>
+<g><rect x="592" y="91" width="64" height="108" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="624" y="145" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">Mute</text>
+</g>
+<g><rect x="662" y="91" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="694" y="117" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">Y</text>
+</g>
+<g><rect x="732" y="82" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="764" y="108" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">U</text>
+</g>
+<g><rect x="802" y="65" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="834" y="91" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">I</text>
+</g>
+<g><rect x="872" y="82" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="904" y="108" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">O</text>
+</g>
+<g><rect x="942" y="99" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="974" y="125" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">P</text>
+</g>
+<g><rect x="1012" y="99" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="1044" y="125" fill="#163b63" font-size="10" font-weight="650" text-anchor="middle" dominant-baseline="central">Backspace</text>
+</g>
+<g><rect x="30" y="155" width="64" height="52" rx="8" fill="#fff0cf" stroke="#ba781d"/>
+<text x="62" y="171" fill="#673909" font-size="10" font-weight="650" text-anchor="middle" dominant-baseline="central">Ctrl+Space</text>
+<text x="62" y="191" fill="#673909" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">Esc</text>
+<path d="M37 181h50" stroke="#ba781d" opacity=".45"/>
+</g>
+<g><rect x="100" y="155" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="132" y="181" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">A</text>
+</g>
+<g><rect x="170" y="138" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="202" y="164" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">S</text>
+</g>
+<g><rect x="240" y="121" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="272" y="147" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">D</text>
+</g>
+<g><rect x="310" y="138" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="342" y="164" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">F</text>
+</g>
+<g><rect x="380" y="145" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="412" y="171" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">G</text>
+</g>
+<g><rect x="662" y="147" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="694" y="173" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">H</text>
+</g>
+<g><rect x="732" y="138" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="764" y="164" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">J</text>
+</g>
+<g><rect x="802" y="121" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="834" y="147" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">K</text>
+</g>
+<g><rect x="872" y="138" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="904" y="164" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">L</text>
+</g>
+<g><rect x="942" y="155" width="64" height="52" rx="8" fill="#fff0cf" stroke="#ba781d"/>
+<text x="974" y="171" fill="#673909" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">—</text>
+<text x="974" y="191" fill="#673909" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">Fn(1)</text>
+<path d="M949 181h50" stroke="#ba781d" opacity=".45"/>
+</g>
+<g><rect x="1012" y="155" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="1044" y="181" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">Enter</text>
+</g>
+<g><rect x="30" y="211" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="62" y="237" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">Shift</text>
+</g>
+<g><rect x="100" y="211" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="132" y="237" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">/</text>
+</g>
+<g><rect x="170" y="194" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="202" y="220" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">Z</text>
+</g>
+<g><rect x="240" y="177" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="272" y="203" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">X</text>
+</g>
+<g><rect x="310" y="194" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="342" y="220" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">C</text>
+</g>
+<g><rect x="380" y="201" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="412" y="227" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">V</text>
+</g>
+<g><rect x="450" y="203" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="482" y="229" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">B</text>
+</g>
+<g><rect x="592" y="203" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="624" y="229" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">M1</text>
+</g>
+<g><rect x="662" y="203" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="694" y="229" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">B</text>
+</g>
+<g><rect x="732" y="194" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="764" y="220" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">N</text>
+</g>
+<g><rect x="802" y="177" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="834" y="203" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">M</text>
+</g>
+<g><rect x="872" y="194" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="904" y="220" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">,</text>
+</g>
+<g><rect x="942" y="211" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="974" y="237" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">.</text>
+</g>
+<g><rect x="1012" y="211" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="1044" y="237" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">TO(1)</text>
+</g>
+<g><rect x="30" y="267" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="62" y="293" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">Cmd</text>
+</g>
+<g><rect x="100" y="267" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="132" y="293" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">MCtrl</text>
+</g>
+<g><rect x="170" y="250" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="202" y="276" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">Ctrl</text>
+</g>
+<g><rect x="240" y="233" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="272" y="259" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">Space</text>
+</g>
+<g><rect x="310" y="250" width="64" height="52" rx="8" fill="#fff0cf" stroke="#ba781d"/>
+<text x="342" y="266" fill="#673909" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">Space</text>
+<text x="342" y="286" fill="#673909" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">Fn(2)</text>
+<path d="M317 276h50" stroke="#ba781d" opacity=".45"/>
+</g>
+<g transform="rotate(15 415 292)"><rect x="383" y="266" width="64" height="52" rx="8" fill="#fff0cf" stroke="#ba781d"/>
+<text x="415" y="282" fill="#673909" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">Space</text>
+<text x="415" y="302" fill="#673909" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">Fn(2)</text>
+<path d="M390 292h50" stroke="#ba781d" opacity=".45"/>
+</g>
+<g><rect x="732" y="250" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="764" y="276" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">Space</text>
+</g>
+<g><rect x="802" y="233" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="834" y="259" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">Fn(2)</text>
+</g>
+<g><rect x="872" y="250" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="904" y="276" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">M3</text>
+</g>
+<g><rect x="942" y="267" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="974" y="293" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">[</text>
+</g>
+<g><rect x="1012" y="267" width="64" height="52" rx="8" fill="#fff" stroke="#9cb2cc"/>
+<text x="1044" y="293" fill="#163b63" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="central">]</text>
+</g>
+<text x="28" y="391" fill="#253d55" font-size="15"><tspan font-weight="700">Knob 0</tspan> · Vol + / Vol −</text>
+<text x="388" y="391" fill="#253d55" font-size="15"><tspan font-weight="700">Knob 1</tspan> · Scroll ↑ / Scroll ↓</text>
+<text x="748" y="391" fill="#253d55" font-size="15"><tspan font-weight="700">Knob 2</tspan> · Vol + / Vol −</text>
+</g></svg>
