@@ -8,7 +8,10 @@ from string import ascii_uppercase
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "doc/materials/image"
-PROFILES = {"mac": "macOS", "windows": "Windows"}
+PROFILES = {
+    "mac": ("macOS", "profiles/mac/mac-profile.json"),
+    "windows": ("Windows", "temp/windows-profile.json"),
+}
 
 # Matrix columns run left to right across the two halves in Launcher.
 COLUMN_Y = (65, 65, 48, 31, 48, 55, 57, 57, 57, 48, 31, 48, 65, 65)
@@ -98,8 +101,8 @@ def render(os_name, layer, keys, tap_holds, knobs):
 
 def main():
     diagrams = {}
-    for name, os_name in PROFILES.items():
-        profile = json.loads((ROOT / "temp" / f"{name}-profile.json").read_text())
+    for name, (os_name, path) in PROFILES.items():
+        profile = json.loads((ROOT / path).read_text(encoding="utf-8"))
         if len(profile["keymap"]) != 8:
             raise ValueError(f"{name}: expected 8 layers")
         for layer, entries in enumerate(profile["keymap"]):
