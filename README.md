@@ -2,6 +2,8 @@
 
 Keychron Orca echo JPのmacOS用・Windows用プロファイルです。このページで両方のLayer 0〜7を確認できます。
 
+プロファイルの読み込み・書き出しは [Keychron Launcher](https://launcher.keychron.com/) で行います。
+
 | プロファイル | 配置図 | インポート用JSON |
 | --- | --- | --- |
 | [macOS](profiles/mac/README.md) | [macOSの配置図](#macos) | [mac-profile.json](profiles/mac/mac-profile.json) |
